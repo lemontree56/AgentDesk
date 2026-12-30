@@ -1,0 +1,19 @@
+# Runtime user data, isolated browser profiles, logs, and personal configs
+data/
+
+# Compiled binaries and release archives (build with build.ps1 or download from Releases)
+*.exe
+*.pdb
+*.dll
+*.zip
+
+# Local personal notes and third-party local plugins
+卸载评估.md
+dsh-desktop-restart/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

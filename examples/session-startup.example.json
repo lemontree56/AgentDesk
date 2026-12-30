@@ -1,0 +1,22 @@
+{
+  "mainDesktopOnly": [
+    {
+      "name": "Example Main-Desktop-Only Tool",
+      "exe": "C:\\Program Files\\ExampleApp\\example.exe",
+      "args": "-minimized"
+    }
+  ],
+  "virtualDesktopOnly": [
+    {
+      "name": "DeepSeek Harness (Isolated VD Profile)",
+      "exe": "%LOCALAPPDATA%\\Programs\\DeepSeek Harness\\DeepSeek Harness.exe",
+      "args": "--user-data-dir=\"%APPDATA%\\dsh-desktop-vd\"",
+      "env": {
+        "DSH_VIRTUAL_DESKTOP": "1"
+      }
+    }
+  ],
+  "virtualDesktopSuppressProcesses": [
+    "ExampleHardwareControlCenter"
+  ]
+}
